@@ -8,7 +8,7 @@ Before you actually start creating packages, I recommend you install the followi
 * [marker](https://chocolatey.org/packages/marker) - display/edit your markdown for package descriptions
 * [notepad++](https://chocolatey.org/packages/notepadplusplus.install) - great programmer's text editor
 * [uninstallview](https://chocolatey.org/packages/uninstallview) - shows uninstall commands for programs
-* [ussf](https://chocolatey.org/packages/ussf) - tells you the silent install settings for many installer types
+* [ussf](https://chocolatey.org/packages/ussf) - tells you the silent install settings for many common installers
 * [wget](https://chocolatey.org/packages/Wget) - to test your download links
 * [winrar](https://chocolatey.org/packages/winrar) - extract self executing EXE files to get to the "real stuff"
 
