@@ -1,7 +1,7 @@
 Before you actually start creating packages, I recommend you install the following program packages via Chocolatey. These will help you down the road. I'll explain later how they are helpful. Trust me on this, they're useful, install them before you need them. You can install them manually or download the packages.config at the end to batch install them easily with "choco install packages.config -y"
 
 
-* [autohotkey.install](https://chocolatey.org/packages?q=autohotkey.install) - for the "hard" stuff
+* [autohotkey.install](https://chocolatey.org/packages/autohotkey.install) - for the "hard" stuff
 * [becyicongrabber](https://chocolatey.org/packages/becyicongrabber) - "borrow" icons from programs
 * [elevate](https://chocolatey.org/packages/elevate) and/or [sudo](https://chocolatey.org/packages/Sudo) - when you forget to run as admin
 * [innoextract](https://chocolatey.org/packages/innoextract) - extract files from packaged .EXEs
