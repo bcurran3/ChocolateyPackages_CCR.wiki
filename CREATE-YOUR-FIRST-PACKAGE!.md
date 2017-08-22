@@ -6,7 +6,7 @@ more stuff here
 
 * [MSI installer](https://github.com/bcurran3/ChocolateyPackages/wiki/MSI)
 * [EXE with installer](https://github.com/bcurran3/ChocolateyPackages/wiki/EXE-(Install))
-* [EXE portable]()
+* [EXE portable](https://github.com/bcurran3/ChocolateyPackages/wiki/EXE-(Portable))
 * [ZIP]()
 * [Chrome extension]()
 * [Firefox extension]()
