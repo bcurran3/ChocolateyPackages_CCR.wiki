@@ -8,3 +8,5 @@ These are "live" documents that will undergo many changes until I feel it's "rig
 * [REASONING](https://github.com/bcurran3/ChocolateyPackages/wiki/Reasoning)
 * [PREPARATION](https://github.com/bcurran3/ChocolateyPackages/wiki/PREPARATION)
 * [CREATE YOUR FIRST PACKAGE!](https://github.com/bcurran3/ChocolateyPackages/wiki/CREATE-YOUR-FIRST-PACKAGE!)
+
+* [WHERE TO GET FURTHER HELP](https://github.com/bcurran3/ChocolateyPackages/wiki/WHERE-TO-GET-FURTHER-HELP)
