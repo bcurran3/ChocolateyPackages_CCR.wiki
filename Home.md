@@ -6,4 +6,4 @@ This is a "live" document and will undergo many changes until I feel it's "right
 TABLE OF CONTENTS
 * [DISCLAIMER](https://github.com/bcurran3/ChocolateyPackages/wiki/Disclaimer)
 * [REASONING](https://github.com/bcurran3/ChocolateyPackages/wiki/Reasoning)
-* [PREP](https://github.com/bcurran3/ChocolateyPackages/wiki/Prep)
+* [PREPERATION](https://github.com/bcurran3/ChocolateyPackages/wiki/PREPERATION)
