@@ -1,5 +1,6 @@
+Before you actually start creating packages, I recommend you install the following program packages. These will help you in down the road. I'll explain later how they are helpful. You can install them manually or download the packages.config at the end to batch install them easily with "choco install packages.config -y"
 
-first install these packages:
+
 * [autohotkey.install](https://chocolatey.org/packages?q=autohotkey.install)
 * [becyicongrabber](https://chocolatey.org/packages/becyicongrabber)
 * [elevate](https://chocolatey.org/packages/elevate) and/or [sudo](https://chocolatey.org/packages/Sudo)
@@ -12,4 +13,4 @@ first install these packages:
 
 
 easy way:
-download https://github.com/bcurran3/ChocolateyPackages/blob/master/_packagingtools_/packages.config and run choco install packages.config -y
+Richt click and save the link to download the file https://github.com/bcurran3/ChocolateyPackages/blob/master/_packagingtools_/packages.config
