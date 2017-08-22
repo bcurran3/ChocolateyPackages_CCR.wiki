@@ -1,15 +1,15 @@
 Before you actually start creating packages, I recommend you install the following program packages. These will help you in down the road. I'll explain later how they are helpful. You can install them manually or download the packages.config at the end to batch install them easily with "choco install packages.config -y"
 
 
-* [autohotkey.install](https://chocolatey.org/packages?q=autohotkey.install)
-* [becyicongrabber](https://chocolatey.org/packages/becyicongrabber)
-* [elevate](https://chocolatey.org/packages/elevate) and/or [sudo](https://chocolatey.org/packages/Sudo)
-* [innoextract](https://chocolatey.org/packages/innoextract)
-* [marker](https://chocolatey.org/packages/marker)
-* [notepad++](https://chocolatey.org/packages/notepadplusplus.install)
-* [uninstallview](https://chocolatey.org/packages/uninstallview)
-* [ussf](https://chocolatey.org/packages/ussf)
-* [wget](https://chocolatey.org/packages/Wget)
+* [autohotkey.install](https://chocolatey.org/packages?q=autohotkey.install) - for the "hard" stuff
+* [becyicongrabber](https://chocolatey.org/packages/becyicongrabber) - "borrow" icons from programs
+* [elevate](https://chocolatey.org/packages/elevate) and/or [sudo](https://chocolatey.org/packages/Sudo) - when you forget to run as admin
+* [innoextract](https://chocolatey.org/packages/innoextract) - extract files from packaged .EXEs
+* [marker](https://chocolatey.org/packages/marker) - display/edit your markdown for package descriptions
+* [notepad++](https://chocolatey.org/packages/notepadplusplus.install) - great programmer's text editor
+* [uninstallview](https://chocolatey.org/packages/uninstallview) - shows uninstall commands for programs
+* [ussf](https://chocolatey.org/packages/ussf) - tells you the silent install settings for many installer types
+* [wget](https://chocolatey.org/packages/Wget) - to test your download links
 
 
 easy way:
