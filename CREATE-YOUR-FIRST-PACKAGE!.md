@@ -4,7 +4,7 @@ Did you get that? OK, let's move on.
 
 more stuff here
 
-* [MSI installer]()
+* [MSI installer](https://github.com/bcurran3/ChocolateyPackages/wiki/MSI)
 * [EXE with installer]()
 * [EXE portable]()
 * [ZIP]()
