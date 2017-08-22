@@ -9,7 +9,7 @@ more stuff here
 * [EXE portable](https://github.com/bcurran3/ChocolateyPackages/wiki/EXE-(Portable))
 * [ZIP](https://github.com/bcurran3/ChocolateyPackages/wiki/ZIP)
 * [Chrome extension]()
-* [Firefox extension]()
+* [Firefox extension](o)
 
 
 
