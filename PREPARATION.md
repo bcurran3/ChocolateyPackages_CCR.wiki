@@ -1,4 +1,4 @@
-Before you actually start creating packages, I recommend you install the following program packages via Chocolatey. These programs will most likely turn out very useful down the road. I'll explain later how they are helpful. Trust me on this, they're useful, install them before you need them. You can install them manually or download the packages.config at the end to batch install them easily with "choco install packages.config -y"
+Before you actually start creating packages, I recommend you install the following program packages via Chocolatey. These programs will most likely turn out very helpful down the road. I'll explain later. Trust me on this, they're useful, install them now before you need them. You can install them manually or download the packages.config at the end to batch install them easily with "choco install packages.config -y"
 
 
 * [autohotkey.install](https://chocolatey.org/packages/autohotkey.install) - for the "hard" stuff
