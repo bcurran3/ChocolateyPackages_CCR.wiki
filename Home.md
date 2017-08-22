@@ -2,7 +2,7 @@ Welcome to the Bill Curran's (BCURRAN3's) Chocolatey Packaging Starter Guide!
 
 This is a "live" document and will undergo many constant changes.
 
-first instal these packages:
+first install these packages:
 [autohotkey.install](https://chocolatey.org/packages?q=autohotkey.install)
 [becyicongrabber](https://chocolatey.org/packages/becyicongrabber)
 [elevate](https://chocolatey.org/packages/elevate) and/or [sudo](https://chocolatey.org/packages/Sudo)
