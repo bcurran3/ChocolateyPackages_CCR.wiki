@@ -10,6 +10,7 @@ Before you actually start creating packages, I recommend you install the followi
 * [uninstallview](https://chocolatey.org/packages/uninstallview) - shows uninstall commands for programs
 * [ussf](https://chocolatey.org/packages/ussf) - tells you the silent install settings for many installer types
 * [wget](https://chocolatey.org/packages/Wget) - to test your download links
+* [winrar](https://chocolatey.org/packages/winrar) - extract self executing EXE files to get to the "real stuff"
 
 
 easy way:
