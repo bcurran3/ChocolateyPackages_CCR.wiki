@@ -13,5 +13,5 @@ Before you actually start creating packages, I recommend you install the followi
 * [winrar](https://chocolatey.org/packages/winrar) - extract self executing EXE files to get to the "real stuff"
 
 
-easy way:
-Richt click and save the link to download the file https://github.com/bcurran3/ChocolateyPackages/blob/master/_packagingtools_/packages.config
+Quick install to save you some typing:
+Right click and save the link to download the file https://github.com/bcurran3/ChocolateyPackages/blob/master/_packagingtools_/packages.config
