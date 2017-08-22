@@ -5,7 +5,7 @@ Did you get that? OK, let's move on.
 more stuff here
 
 * [MSI installer](https://github.com/bcurran3/ChocolateyPackages/wiki/MSI)
-* [EXE with installer]()
+* [EXE with installer](https://github.com/bcurran3/ChocolateyPackages/wiki/EXE-(Install))
 * [EXE portable]()
 * [ZIP]()
 * [Chrome extension]()
