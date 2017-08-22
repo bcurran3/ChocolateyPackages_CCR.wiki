@@ -1,1 +1,1 @@
-I am not affiliated with Chocolatey in any way other than I volunteer my time to create packages for the Chocolatey public feed. Insert standard disclaimer here that if your computer blows up, your cat dies, the planets collide, it's not my fault.
+I am not affiliated with Chocolatey in any way other than I volunteer my time to create packages for the Chocolatey public feed. Insert standard disclaimer here that if your computer blows up, your cat dies, the planets collide, it's not my fault. Follow my advice at your own volition.
