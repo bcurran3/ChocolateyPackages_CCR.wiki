@@ -8,7 +8,7 @@ more stuff here
 * [EXE with installer](https://github.com/bcurran3/ChocolateyPackages/wiki/EXE-(Install))
 * [EXE portable](https://github.com/bcurran3/ChocolateyPackages/wiki/EXE-(Portable))
 * [ZIP](https://github.com/bcurran3/ChocolateyPackages/wiki/ZIP)
-* [Chrome extension]()
+* [Chrome extension](https://github.com/bcurran3/ChocolateyPackages/wiki/CHROME-EXTENSION)
 * [Firefox extension](o)
 
 
