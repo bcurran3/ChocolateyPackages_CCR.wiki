@@ -14,17 +14,5 @@ first install these packages:
 [wget](https://chocolatey.org/packages/Wget)
 
 
-
-<?xml version="1.0" encoding="utf-8"?>
-<packages>
-   <package id="autohotkey.install" />
-   <package id="becyicongrabber" />
-   <package id="elevate" />
-   <package id="innoextract" />
-   <package id="marker" />
-   <package id="notepad++" />
-   <package id="sudo" />
-   <package id="uninstallview" />
-   <package id="ussf" />
-   <package id="wget" />
-</packages>
+easy way:
+download https://github.com/bcurran3/ChocolateyPackages/blob/master/_packagingtools_/packages.config and run choco install packages.config -y
